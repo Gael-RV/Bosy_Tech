@@ -17,6 +17,23 @@
   }
 }
 
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #F5F3FA !important;
+}
+
+/* Fond des zones principales */
+main {
+  background-color: #F5F3FA !important;
+  min-height: 100vh;
+}
+
 .hero {
   position: relative;
 
